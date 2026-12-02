@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /login.html
+Disallow: /account.html
 
 Sitemap: https://YOURDOMAIN.COM/sitemap.xml

@@ -3,15 +3,15 @@ const T={
  skip:{en:'Skip to content',id:'Langsung ke konten'},menu:{en:'Menu',id:'Menu'},
  c_News:{en:'News',id:'Berita'},c_Culture:{en:'Culture',id:'Budaya'},c_Community:{en:'Community',id:'Komunitas'},c_Business:{en:'Business',id:'Bisnis'},c_Lifestyle:{en:'Lifestyle',id:'Gaya Hidup'},
  h_title:{en:'Indonesian stories, told from America.',id:'Kisah Indonesia, dituturkan dari Amerika.'},
- h_sub:{en:"The largest Indonesian news and multimedia portal in the USA, published since 2007.",id:"Portal berita dan multimedia Indonesia terbesar di Amerika Serikat, terbit sejak 2007."},
+ h_sub:{en:"The largest Indonesian news and multimedia portal in the USA. Published since 2007, with a new issue every month, in English and Indonesian.",id:"Portal berita dan multimedia Indonesia terbesar di Amerika Serikat. Terbit sejak 2007, dengan edisi baru setiap bulan, dalam bahasa Inggris dan Indonesia."},
  h_cta:{en:'Read the latest issue',id:'Baca edisi terbaru'},h_cta2:{en:'Browse archive',id:'Jelajahi arsip'},
- recent:{en:'Recent issues',id:'Edisi terbaru'},all_issues:{en:'View full archive',id:'Lihat semua arsip'},
- browse:{en:'Browse by topic',id:'Jelajahi per topik'},
+ recent:{en:"A new issue, every month",id:"Edisi baru, setiap bulan"},all_issues:{en:"Explore the full archive",id:"Jelajahi seluruh arsip"},
+ browse:{en:"Everything our community cares about",id:"Semua yang penting bagi komunitas kita"},
  read:{en:'Read online',id:'Baca online'},pdf:{en:'Download PDF',id:'Unduh PDF'},soon:{en:'Coming soon',id:'Segera hadir'},
  issue:{en:'Edition',id:'Edisi'},close:{en:'Close',id:'Tutup'},
  d_def:{en:'Explore the {m} {y} edition of Kabari Magazine, with features on {c}, interviews and community highlights.',id:'Jelajahi edisi {m} {y} Majalah Kabari, dengan liputan {c}, wawancara, dan sorotan komunitas.'},
  l_title:{en:'Latest issue',id:'Edisi terbaru'},
- a_title:{en:'Magazine archive',id:'Arsip majalah'},all:{en:'All',id:'Semua'},yr:{en:'Year',id:'Tahun'},cat:{en:'Topic',id:'Topik'},
+ a_title:{en:"Magazine Archive",id:"Arsip Majalah"},all:{en:'All',id:'Semua'},yr:{en:'Year',id:'Tahun'},cat:{en:'Topic',id:'Topik'},
  search:{en:'Search by month or year',id:'Cari berdasarkan bulan atau tahun'},none:{en:'No issues match. Try another year, topic or search.',id:'Tidak ada edisi yang cocok. Coba tahun, topik, atau kata kunci lain.'},
  count:{en:'{n} issues',id:'{n} edisi'},
  a_sub:{en:'Every monthly issue of Kabari Magazine in one place. Use the filters to find the one you want.',id:'Setiap edisi bulanan Majalah Kabari di satu tempat. Gunakan filter untuk menemukan edisi yang Anda cari.'},
@@ -21,7 +21,7 @@ const T={
  fy_t:{en:'Search by Year',id:'Cari berdasarkan Tahun'},fy_d:{en:'Show the issues from one year.',id:'Tampilkan edisi dari satu tahun.'},
  y_more:{en:'See more',id:'Lihat lainnya'},y_less:{en:'See less',id:'Lihat lebih sedikit'},
  ab_t:{en:'About Kabari',id:'Tentang Kabari'},
- ab1:{en:"Kabari Magazine is the largest Indonesian news and multimedia portal in the USA. First published in 2007, it has kept growing ever since, connecting Indonesians across America with news, culture and community.",id:"Majalah Kabari adalah portal berita dan multimedia Indonesia terbesar di Amerika Serikat. Pertama terbit pada 2007, Kabari terus berkembang dan menghubungkan masyarakat Indonesia di seluruh Amerika dengan berita, budaya, dan komunitas."},
+ ab1:{en:"Kabari Magazine is the largest Indonesian news and multimedia portal in the USA. Since 2007, we have connected Indonesians across America with news, culture and community, one monthly issue at a time.",id:"Majalah Kabari adalah portal berita dan multimedia Indonesia terbesar di Amerika Serikat. Sejak 2007, kami menghubungkan masyarakat Indonesia di seluruh Amerika dengan berita, budaya, dan komunitas, satu edisi bulanan demi satu edisi."},
  ab2:{en:'Our mission is to connect, inform and inspire, from in-depth reporting on immigration and business to features on food and culture that link the homeland with the diaspora.',id:'Misi kami adalah menghubungkan, menginformasikan, dan menginspirasi, dari liputan mendalam tentang imigrasi dan bisnis hingga kisah kuliner dan budaya yang menjembatani tanah air dan diaspora.'},
  ab_eye:{en:'About Kabari Magazine',id:'Tentang Majalah Kabari'},
  ab_band:{en:'About',id:'Tentang'},bd_latest:{en:'Latest',id:'Terbaru'},bd_sub:{en:'Kabari Magazine',id:'Majalah Kabari'},
@@ -29,11 +29,11 @@ const T={
  st_since:{en:'Publishing since',id:'Terbit sejak'},
  st_issues:{en:'Issues in the archive',id:'Edisi dalam arsip'},
  st_topics:{en:'Topics covered',id:'Topik liputan'},
- p_t:{en:'What we stand for',id:'Apa yang kami perjuangkan'},
+ p_t:{en:"What sets Kabari apart",id:"Yang membedakan Kabari"},
  p1:{en:'Connect',id:'Menghubungkan'},
  p1d:{en:'Linking the homeland with the Indonesian diaspora across the United States.',id:'Menjembatani tanah air dengan diaspora Indonesia di seluruh Amerika Serikat.'},
  p2:{en:'Inform',id:'Menginformasikan'},
- p2d:{en:'In-depth reporting on subjects such as immigration and business.',id:'Liputan mendalam tentang berbagai hal seperti imigrasi dan bisnis.'},
+ p2d:{en:"In-depth reporting on the subjects that matter most, such as immigration and business.",id:"Liputan mendalam tentang hal-hal yang paling penting, seperti imigrasi dan bisnis."},
  p3:{en:'Inspire',id:'Menginspirasi'},
  p3d:{en:'Vibrant features on food and culture that celebrate Indonesian life abroad.',id:'Fitur menarik tentang kuliner dan budaya yang merayakan kehidupan Indonesia di perantauan.'},
  tl_t:{en:'Our story, 2007 to today',id:'Kisah kami, 2007 hingga kini'},
@@ -145,6 +145,8 @@ const T={
  lg_s1:{en:"Weak",id:"Lemah"},lg_s2:{en:"Okay",id:"Cukup"},lg_s3:{en:"Strong",id:"Kuat"},
  lg_ok:{en:"Welcome to Kabari",id:"Selamat datang di Kabari"},lg_ok_s:{en:"Taking you to your library...",id:"Mengantar Anda ke perpustakaan..."},
  lg_c1:{en:"Since 2007",id:"Sejak 2007"},lg_c2:{en:"English & Indonesian",id:"Inggris & Indonesia"},
+ ab_s1:{en:"Kabari began in 2007 as a printed publication for Indonesians in the United States, and has grown with its community ever since, from print to a digital archive of monthly issues you can read online.",id:"Kabari terbit pertama pada 2007 sebagai media cetak untuk orang Indonesia di Amerika Serikat, dan terus tumbuh bersama komunitasnya, dari media cetak menjadi arsip digital edisi bulanan yang dapat dibaca online."},
+ ab_s2:{en:"We report on immigration and business, celebrate food and culture, and share community news from across America, in English and Indonesian, so every generation can find itself in our pages.",id:"Kami meliput imigrasi dan bisnis, merayakan kuliner dan budaya, serta berbagi kabar komunitas dari seluruh Amerika, dalam bahasa Inggris dan Indonesia, agar setiap generasi menemukan dirinya di halaman kami."},
  mq_1:{en:"Indonesian Stories from America",id:"Kisah Indonesia dari Amerika"},mq_2:{en:"Published since 2007",id:"Terbit sejak 2007"},mq_3:{en:"Culture & Heritage",id:"Budaya & Warisan"},mq_4:{en:"Diaspora Voices",id:"Suara Diaspora"},mq_5:{en:"Business & Community",id:"Bisnis & Komunitas"},
  sb_t:{en:"Stories from Home, Straight to Your Inbox",id:"Kisah dari Tanah Air, Langsung ke Email Anda"},
  sb_l:{en:"2007",id:"2007"},sb_ld:{en:"Publishing since 2007: the largest Indonesian news and multimedia portal in the USA.",id:"Terbit sejak 2007: portal berita dan multimedia Indonesia terbesar di Amerika Serikat."},
@@ -271,7 +273,6 @@ function shell(){
   $('#hdr').innerHTML=`<a class="skip" href="#main" data-i="skip"></a><header><a class="logo" href="index.html" aria-label="Kabari Magazine home"><img src="logo/kabari-header.svg" alt="Kabari Magazine"></a><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav">${nav.map(([p,k])=>`<a href="${p}.html" data-i="${k}"${p===page?' aria-current="page"':''}></a>`).join('')}</nav><div class="hbtns"><a class="hb hb-acc" href="login.html" data-al="ac_nav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.6 3.8-5.6 7.5-5.6s6.7 2 7.5 5.6"/></svg></a></div><div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="id">ID</button></div></header>`;
   $('#ftr').innerHTML=`<footer class="kf"><div class="kf-in"><div class="kf-g"><div class="kf-b"><img class="flogo" src="logo/kabari-header.svg" alt="Kabari Magazine"><p data-i="f_tag"></p></div><div><h4 data-i="fc_acc"></h4><ul><li><a href="login.html" data-i="ac_signin"></a></li><li><a href="login.html?mode=register" data-i="ac_create"></a></li><li><a href="account.html" data-i="ac_favs"></a></li></ul></div><div><h4 data-i="fc_store"></h4><ul><li><a href="latest.html" data-i="nav_latest"></a></li><li><a href="archive.html" data-i="fl_all"></a></li><li><a href="contact.html?topic=backissue" data-i="ct_i_back"></a></li><li><a href="${subHref()}" data-i="sub_btn"></a></li></ul></div><div><h4 data-i="fc_about"></h4><ul><li><a href="about.html" data-i="fl_about"></a></li><li><a href="contact.html" data-i="nav_contact"></a></li><li><a href="contact.html?topic=advertising" data-i="fl_advp"></a></li><li><a href="contact.html?topic=story" data-i="fl_story"></a></li></ul></div>${socBtns()?`<div><h4 data-i="fc_soc"></h4><div class="sis">${socBtns()}</div></div>`:''}</div><div class="kf-bot"><span>© ${new Date().getFullYear()} Kabari Magazine. <span data-i="f_rights"></span></span><span><a href="privacy.html" data-i="f_priv"></a> &nbsp;·&nbsp; <a href="terms.html" data-i="f_terms"></a></span></div></div></footer>
   <dialog id="dlg"><button class="x" aria-label="Close">×</button><div class="mg"><div class="mc"></div><div><span class="tag"></span><h2 id="mt"></h2><p class="md"></p><div class="acts"></div></div></div></dialog>`;
-  {const j=document.createElement('script');j.type='application/ld+json';j.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Organization',name:'Kabari Magazine',url:location.origin+'/',foundingDate:'2007',address:{'@type':'PostalAddress',addressLocality:'San Francisco',addressCountry:'US'},email:CONFIG.email,sameAs:Object.values(CONFIG.social).filter(Boolean)});document.head.appendChild(j)}
   document.addEventListener('click',e=>{const f=e.target.closest('[data-fav]');if(f){e.preventDefault();toggleFav(f.dataset.fav)}});
   $('.burger').onclick=e=>{const o=$('#nav').classList.toggle('open');e.target.setAttribute('aria-expanded',o)};
   $$('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));

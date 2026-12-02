@@ -408,3 +408,8 @@ body.lgp{background:#070707;color:#fff;overflow-x:hidden}
 .hs-d[aria-current=true]{width:1.5rem;background:var(--lime)}
 @media(max-width:800px){.hs-stage{width:min(62vw,280px)}.hs{gap:1.1rem}}
 @media(prefers-reduced-motion:reduce){.hs-s{transition:opacity .2s}}
+
+/* ===== Didot top heading (About, Contact, Archive). Didot on Apple devices, Bodoni Moda elsewhere ===== */
+:root{--f4:'Didot','Bodoni Moda','Bodoni MT','Didot LT STD','Playfair Display',Georgia,serif}
+body[data-page=about] h1,body[data-page=contact] h1,body[data-page=archive] h1{font-family:var(--f4);font-optical-sizing:auto}
+
