@@ -17,7 +17,7 @@ const CONFIG={
 <!-- End Constant Contact Inline Form Code -->`                     // 2) Inline Code (shows the form on the home page)
   },
   signupUrl:'',                   // Constant Contact sign-up form link (see instructions). Empty = Subscribe opens an email to info@
-  social:{facebook:'https://facebook.com/ikutkabari',instagram:'https://instagram.com/ikutkabari',pinterest:'https://pinterest.com/kabari',x:'',youtube:''},
+  social:{facebook:'https://web.facebook.com/kabarimagazine',instagram:'https://www.instagram.com/kabarinews',pinterest:'https://www.pinterest.com/kabarinews/pins',x:'https://twitter.com/ikutkabari',youtube:''},
 // Firebase setup
 firebase: {
   apiKey: "AIzaSyB088KOXbcvLvGdFUkR5Whxs2qX8InSxy0",
